@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+netty-transport-native-epoll-4.1.101.Final-linux-aarch_64.jar>aliyun-all=
+netty-transport-native-epoll-4.1.101.Final-linux-aarch_64.jar>huaweicloud=
+netty-transport-native-epoll-4.1.101.Final-linux-x86_64.jar>aliyun-all=
+netty-transport-native-epoll-4.1.101.Final-linux-x86_64.jar>huaweicloud=
+netty-transport-native-epoll-4.1.101.Final.pom>aliyun-all=
+netty-transport-native-epoll-4.1.101.Final.pom>huaweicloud=

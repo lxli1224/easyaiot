@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:36:14 CST 2026
+jna-5.7.0.jar>aliyun-all=
+jna-5.7.0.jar>aliyun-plugin=
+jna-5.7.0.pom>aliyun-all=
+jna-5.7.0.pom>aliyun-plugin=

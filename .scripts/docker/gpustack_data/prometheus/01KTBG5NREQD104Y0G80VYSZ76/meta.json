@@ -1,0 +1,17 @@
+{
+	"ulid": "01KTBG5NREQD104Y0G80VYSZ76",
+	"minTime": 1780639201283,
+	"maxTime": 1780646400000,
+	"stats": {
+		"numSamples": 30240,
+		"numSeries": 21,
+		"numChunks": 252
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01KTBG5NREQD104Y0G80VYSZ76"
+		]
+	},
+	"version": 1
+}

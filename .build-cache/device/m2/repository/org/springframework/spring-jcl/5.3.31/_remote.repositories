@@ -1,0 +1,7 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:36:14 CST 2026
+spring-jcl-5.3.31.jar>aliyun-all=
+spring-jcl-5.3.31.jar>aliyun-plugin=
+spring-jcl-5.3.31.jar>huaweicloud=
+spring-jcl-5.3.31.pom>aliyun-all=
+spring-jcl-5.3.31.pom>huaweicloud=

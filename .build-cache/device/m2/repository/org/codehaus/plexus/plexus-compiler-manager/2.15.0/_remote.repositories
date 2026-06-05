@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:53 CST 2026
+plexus-compiler-manager-2.15.0.jar>aliyun-all=
+plexus-compiler-manager-2.15.0.jar>aliyun-plugin=
+plexus-compiler-manager-2.15.0.pom>aliyun-all=
+plexus-compiler-manager-2.15.0.pom>aliyun-plugin=

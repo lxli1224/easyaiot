@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+classgraph-4.8.149.jar>aliyun-all=
+classgraph-4.8.149.jar>huaweicloud=
+classgraph-4.8.149.pom>aliyun-all=
+classgraph-4.8.149.pom>huaweicloud=

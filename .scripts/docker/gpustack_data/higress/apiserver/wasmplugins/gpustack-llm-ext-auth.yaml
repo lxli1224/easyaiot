@@ -1,0 +1,110 @@
+apiVersion: extensions.higress.io/v1alpha1
+kind: WasmPlugin
+metadata:
+  creationTimestamp: "2026-06-04T11:30:25Z"
+  labels:
+    gpustack.ai/managed: "true"
+  managedFields:
+  - apiVersion: extensions.higress.io/v1alpha1
+    fieldsType: FieldsV1
+    fieldsV1:
+      f:metadata:
+        f:labels:
+          .: {}
+          f:gpustack.ai/managed: {}
+      f:spec:
+        f:defaultConfig:
+          .: {}
+          f:http_service:
+            .: {}
+            f:authorization_request:
+              .: {}
+              f:allowed_headers: {}
+            f:authorization_response:
+              .: {}
+              f:allowed_upstream_headers: {}
+            f:endpoint:
+              .: {}
+              f:path: {}
+              f:request_method: {}
+              f:service_name: {}
+              f:service_port: {}
+            f:endpoint_mode: {}
+            f:timeout: {}
+          f:match_list: {}
+          f:match_type: {}
+        f:defaultConfigDisable: {}
+        f:failStrategy: {}
+        f:matchRules: {}
+        f:phase: {}
+        f:priority: {}
+        f:url: {}
+    manager: OpenAPI-Generator
+    operation: Update
+    time: "2026-06-04T11:30:25Z"
+  name: gpustack-llm-ext-auth
+  namespace: higress-system
+  resourceVersion: "1"
+spec:
+  defaultConfig:
+    http_service:
+      authorization_request:
+        allowed_headers:
+        - exact: X-GPUStack-Real-IP
+        - exact: x-higress-llm-model
+        - exact: x-api-key
+        - exact: cookie
+      authorization_response:
+        allowed_upstream_headers:
+        - exact: X-Mse-Consumer
+        - exact: Authorization
+        - exact: cookie
+        - exact: X-GPUStack-Original-Cookies
+        - exact: X-GPUStack-Original-Authorization
+      endpoint:
+        path: /token-auth
+        request_method: GET
+        service_name: gpustack.static
+        service_port: 80
+      endpoint_mode: forward_auth
+      timeout: 30000
+    match_list:
+    - match_rule_path: /
+      match_rule_type: prefix
+    match_type: blacklist
+  defaultConfigDisable: false
+  failStrategy: FAIL_OPEN
+  matchRules:
+  - config:
+      http_service:
+        authorization_request:
+          allowed_headers:
+          - exact: X-GPUStack-Real-IP
+          - exact: x-higress-llm-model
+          - exact: x-api-key
+          - exact: cookie
+        authorization_response:
+          allowed_upstream_headers:
+          - exact: X-Mse-Consumer
+          - exact: Authorization
+          - exact: cookie
+          - exact: X-GPUStack-Original-Cookies
+          - exact: X-GPUStack-Original-Authorization
+        endpoint:
+          path: /token-auth
+          request_method: GET
+          service_name: gpustack.static
+          service_port: 80
+        endpoint_mode: forward_auth
+        timeout: 30000
+      match_list:
+      - match_rule_path: /
+        match_rule_type: prefix
+      match_type: whitelist
+    configDisable: false
+    ingress:
+    - gpustack
+  phase: AUTHN
+  priority: 360
+  url: http://127.0.0.1:30080/wasm-plugins/ext-auth/2.0.0/plugin.wasm
+status: {}

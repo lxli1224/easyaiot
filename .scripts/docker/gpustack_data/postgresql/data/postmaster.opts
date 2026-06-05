@@ -1,0 +1,1 @@
+/usr/lib/postgresql/17/bin/postgres "-D" "/var/lib/gpustack/postgresql/data" "-p" "5432" "-c" "config_file=/etc/postgresql/main/postgresql.conf" "-c" "hba_file=/etc/postgresql/main/pg_hba.conf"

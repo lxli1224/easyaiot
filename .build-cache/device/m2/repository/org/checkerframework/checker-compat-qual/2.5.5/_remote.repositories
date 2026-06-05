@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:36:14 CST 2026
+checker-compat-qual-2.5.5.jar>aliyun-all=
+checker-compat-qual-2.5.5.jar>aliyun-plugin=
+checker-compat-qual-2.5.5.pom>aliyun-all=
+checker-compat-qual-2.5.5.pom>aliyun-plugin=

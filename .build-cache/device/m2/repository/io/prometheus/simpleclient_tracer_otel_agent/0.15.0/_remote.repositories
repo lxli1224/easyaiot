@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:36:03 CST 2026
+simpleclient_tracer_otel_agent-0.15.0.jar>aliyun-all=
+simpleclient_tracer_otel_agent-0.15.0.jar>huaweicloud=
+simpleclient_tracer_otel_agent-0.15.0.pom>aliyun-all=
+simpleclient_tracer_otel_agent-0.15.0.pom>huaweicloud=

@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+reactor-core-3.4.34.jar>aliyun-all=
+reactor-core-3.4.34.jar>huaweicloud=
+reactor-core-3.4.34.pom>aliyun-all=
+reactor-core-3.4.34.pom>huaweicloud=

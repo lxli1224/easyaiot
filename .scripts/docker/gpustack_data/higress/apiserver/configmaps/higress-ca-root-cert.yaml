@@ -1,0 +1,59 @@
+apiVersion: v1
+data:
+  root-cert.pem: |
+    -----BEGIN CERTIFICATE-----
+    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
+    -----END CERTIFICATE-----
+kind: ConfigMap
+metadata:
+  creationTimestamp: "2026-06-04T11:30:25Z"
+  labels:
+    istio.io/config: "true"
+  managedFields:
+  - apiVersion: v1
+    fieldsType: FieldsV1
+    fieldsV1:
+      f:data:
+        .: {}
+        f:root-cert.pem: {}
+      f:metadata:
+        f:labels:
+          .: {}
+          f:istio.io/config: {}
+    manager: pilot-discovery
+    operation: Update
+    time: "2026-06-04T12:10:18Z"
+  name: higress-ca-root-cert
+  namespace: higress-system
+  resourceVersion: "4"

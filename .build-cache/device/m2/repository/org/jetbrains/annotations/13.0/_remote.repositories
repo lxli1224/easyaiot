@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+annotations-13.0.jar>aliyun-all=
+annotations-13.0.jar>huaweicloud=
+annotations-13.0.pom>aliyun-all=
+annotations-13.0.pom>huaweicloud=

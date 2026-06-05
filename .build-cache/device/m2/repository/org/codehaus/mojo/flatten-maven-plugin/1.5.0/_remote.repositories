@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:31:59 CST 2026
+flatten-maven-plugin-1.5.0.jar>aliyun-all=
+flatten-maven-plugin-1.5.0.jar>aliyun-plugin=
+flatten-maven-plugin-1.5.0.pom>aliyun-all=
+flatten-maven-plugin-1.5.0.pom>aliyun-plugin=

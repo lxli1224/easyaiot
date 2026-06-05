@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:36:37 CST 2026
+feign-okhttp-11.10.jar>aliyun-all=
+feign-okhttp-11.10.jar>huaweicloud=
+feign-okhttp-11.10.pom>aliyun-all=
+feign-okhttp-11.10.pom>huaweicloud=

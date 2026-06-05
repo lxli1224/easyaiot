@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:36:14 CST 2026
+maven-model-3.0.jar>aliyun-all=
+maven-model-3.0.jar>aliyun-plugin=
+maven-model-3.0.pom>aliyun-all=
+maven-model-3.0.pom>aliyun-plugin=

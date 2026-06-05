@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:39:03 CST 2026
+mysql-connector-j-8.0.33.jar>aliyun-all=
+mysql-connector-j-8.0.33.jar>huaweicloud=
+mysql-connector-j-8.0.33.pom>aliyun-all=
+mysql-connector-j-8.0.33.pom>huaweicloud=

@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+commons-codec-1.15.jar>aliyun-all=
+commons-codec-1.15.jar>huaweicloud=
+commons-codec-1.15.pom>aliyun-all=
+commons-codec-1.15.pom>huaweicloud=

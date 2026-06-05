@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+mockito-junit-jupiter-4.5.1.jar>aliyun-all=
+mockito-junit-jupiter-4.5.1.jar>huaweicloud=
+mockito-junit-jupiter-4.5.1.pom>aliyun-all=
+mockito-junit-jupiter-4.5.1.pom>huaweicloud=

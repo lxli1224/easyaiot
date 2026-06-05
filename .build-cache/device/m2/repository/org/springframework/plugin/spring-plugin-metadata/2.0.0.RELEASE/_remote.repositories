@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+spring-plugin-metadata-2.0.0.RELEASE.jar>aliyun-all=
+spring-plugin-metadata-2.0.0.RELEASE.jar>huaweicloud=
+spring-plugin-metadata-2.0.0.RELEASE.pom>aliyun-all=
+spring-plugin-metadata-2.0.0.RELEASE.pom>huaweicloud=

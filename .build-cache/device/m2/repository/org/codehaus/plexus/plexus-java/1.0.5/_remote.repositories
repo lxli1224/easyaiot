@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:34:31 CST 2026
+plexus-java-1.0.5.jar>aliyun-all=
+plexus-java-1.0.5.jar>aliyun-plugin=
+plexus-java-1.0.5.pom>aliyun-all=
+plexus-java-1.0.5.pom>aliyun-plugin=

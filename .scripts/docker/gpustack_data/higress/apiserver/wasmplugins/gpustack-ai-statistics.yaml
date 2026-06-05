@@ -1,0 +1,45 @@
+apiVersion: extensions.higress.io/v1alpha1
+kind: WasmPlugin
+metadata:
+  creationTimestamp: "2026-06-04T11:30:25Z"
+  labels:
+    gpustack.ai/managed: "true"
+  managedFields:
+  - apiVersion: extensions.higress.io/v1alpha1
+    fieldsType: FieldsV1
+    fieldsV1:
+      f:metadata:
+        f:labels:
+          .: {}
+          f:gpustack.ai/managed: {}
+      f:spec:
+        f:defaultConfig:
+          .: {}
+          f:attributes: {}
+          f:enable_content_types: {}
+        f:defaultConfigDisable: {}
+        f:failStrategy: {}
+        f:priority: {}
+        f:url: {}
+    manager: OpenAPI-Generator
+    operation: Update
+    time: "2026-06-04T11:30:25Z"
+  name: gpustack-ai-statistics
+  namespace: higress-system
+  resourceVersion: "4"
+spec:
+  defaultConfig:
+    attributes:
+    - apply_to_log: true
+      apply_to_span: false
+      key: consumer
+      value: x-mse-consumer
+      value_source: request_header
+    enable_content_types:
+    - application/json
+    - text/event-stream
+  defaultConfigDisable: false
+  failStrategy: FAIL_OPEN
+  priority: 900
+  url: http://127.0.0.1:30080/wasm-plugins/ai-statistics/2.0.0/plugin.wasm
+status: {}

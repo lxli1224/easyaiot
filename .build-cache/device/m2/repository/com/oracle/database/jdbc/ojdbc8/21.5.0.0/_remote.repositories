@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:39:03 CST 2026
+ojdbc8-21.5.0.0.jar>aliyun-all=
+ojdbc8-21.5.0.0.jar>huaweicloud=
+ojdbc8-21.5.0.0.pom>aliyun-all=
+ojdbc8-21.5.0.0.pom>huaweicloud=

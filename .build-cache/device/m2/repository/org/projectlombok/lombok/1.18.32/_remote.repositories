@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+lombok-1.18.32.jar>aliyun-all=
+lombok-1.18.32.jar>huaweicloud=
+lombok-1.18.32.pom>aliyun-all=
+lombok-1.18.32.pom>huaweicloud=

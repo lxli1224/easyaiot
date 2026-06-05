@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+snakeyaml-1.30.jar>aliyun-all=
+snakeyaml-1.30.jar>huaweicloud=
+snakeyaml-1.30.pom>aliyun-all=
+snakeyaml-1.30.pom>huaweicloud=

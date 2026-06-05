@@ -1,0 +1,141 @@
+=====================================================================
+ EasyAIoT DevOps 决策报告
+ 日期：2026-06-02
+ 作者：DevOps 工程师
+=====================================================================
+
+一、现状分析
+============
+
+1. 【严重】健康检查路径错误 — 所有容器 Unhealthy 的根本原因
+----------------------------------------------------------------------
+docker-compose.yml 中所有服务的 healthcheck 配置为：
+  test: [ CMD, curl, -f, http://localhost:<port>]
+
+但 Spring Boot Actuator 的健康端点路径是：/actuator/health
+实测验证：
+  curl localhost:48099/     → HTTP 404（返回 Spring Boot 统一错误 JSON）
+  curl localhost:48083/    → 无响应（服务未就绪或路径不存在）
+
+结论：healthcheck 永远无法通过，因为根路径 / 不是健康检查端点。
+
+影响：所有声明了 healthcheck 的服务（iot-system/infra/device/dataset/tdengine/file/message/sink/gb28181）
+全部处于 unhealthy 状态，进而导致 iot-device 等依赖服务的 depends_on 链无法正常启动。
+
+---
+
+2. 【中等】iot-gateway / iot-gb28181 Nacos 地址仍然是 localhost
+----------------------------------------------------------------------
+docker-compose.yml 显示：
+  iot-gateway：network_mode: host，SPRING_CLOUD_NACOS_*_ADDR=localhost:8848
+  iot-gb28181：network_mode: host，SPRING_CLOUD_NACOS_*_ADDR=localhost:8848
+
+这两服务使用 host 网络模式，但 docker-compose 的环境变量中 Nacos 地址仍是 localhost:8848。
+实际 Nacos 容器名为 easyaiot-nacos，监听 8848 端口。
+需确认 easyaiot-nacos 是否在 host 网络直接暴露 8848（已确认有端口映射）。
+
+---
+
+3. 【低】application-local.yaml 中仍有 localhost 硬编码
+----------------------------------------------------------------------
+现场审计结果：
+
+  iot-message/application-local.yaml：
+    - datasource.master.url: jdbc:postgresql://127.0.0.1:5432/iot-message20  ❌
+    - datasource.video.url:    jdbc:postgresql://127.0.0.1:5432/iot-video20    ❌
+    - redis.host: localhost                                           ❌
+    - kafka.bootstrap-servers: localhost:9092                          ❌
+    - minio.endpoint: http://localhost                                ❌
+
+  iot-system/application-local.yaml：
+    - datasource.master.url: jdbc:postgresql://localhost:5432/...      ❌
+    - redis.host: localhost                                           ❌
+
+好消息：docker-compose.yml 已传入环境变量覆盖：
+  SPRING_DATASOURCE_DYNAMIC_DATASOURCE_MASTER_URL=jdbc:postgresql://PostgresSQL:5432/...
+  SPRING_REDIS_HOST=Redis
+  SPRING_KAFKA_BOOTSTRAP_SERVERS=Kafka:9092
+  MINIO_ENDPOINT=http://MinIO:9000
+
+Spring Boot relaxed binding 会用环境变量覆盖 YAML 中的配置，理论上连接应正常。
+但建议稳定后批量替换，消除隐患。
+
+---
+
+4. 【正常】iot-device 启动命令确认
+----------------------------------------------------------------------
+docker inspect 确认：启动命令为 java  -jar app.jar
+使用 Docker 网络（默认 easyaiot-network），Nacos 地址为 Nacos:8848，连接正常。
+
+---
+
+二、优先级排序与修复方案
+========================
+
+【P0 — 立即修复】健康检查路径错误
+--------------------------------------
+修改 docker-compose.yml 中所有 healthcheck 的 test：
+  错误：curl -f http://localhost:<port>
+  正确：curl -f http://localhost:<port>/actuator/health
+
+需要修改的服务：iot-system, iot-infra, iot-device, iot-dataset,
+               iot-tdengine, iot-file, iot-message, iot-sink, iot-gb28181
+
+sed 批量替换（进入 DEVICE 目录执行）：
+  sed -i 's|http://localhost:\([0-9]*\)]|http://localhost:\1/actuator/health]|g' docker-compose.yml
+
+修改完成后：
+  docker-compose down && docker-compose up -d
+
+---
+
+【P1 — 确认】Nacos 网络可达性
+--------------------------------------
+检查 Nacos 网络模式：
+  docker inspect easyaiot-nacos --format '{{.HostConfig.NetworkMode}}'
+
+如果 Nacos 只在 easyaiot-network 内，host 模式的 gateway/gb28181 无法通过 localhost 访问。
+建议：将 iot-gateway 和 iot-gb28181 也加入 easyaiot-network，
+     同时将 SPRING_CLOUD_NACOS_*_ADDR 改为 easyaiot-nacos:8848。
+
+---
+
+【P2 — 暂不修改】application-local.yaml localhost 硬编码
+-----------------------------------------------------------
+理由：docker-compose 环境变量覆盖已到位，无需重新打包 JAR。
+但建议稳定后批量 sed 替换掉 localhost 硬编码，避免环境变量失效时出错。
+
+---
+
+【P3 — 监控】CPU 负载 28+
+--------------------------------------
+原因：10 个 Java 服务同时启动，每个扫描 304 个 URL 的反射，加上 Spring Boot 启动计算，
+4 核 CPU 峰值跑满是正常现象。观察 3-5 分钟后应自然回落。
+若持续不回落，检查 Full GC：docker logs <container> | grep -i 'full gc'
+
+---
+
+三、是否需要重新打包 JAR？
+==========================
+答案：不需要。
+
+理由：
+  1. 所有关键配置（DB/Redis/Kafka/MinIO/Nacos）已通过 docker-compose 环境变量注入
+  2. application-local.yaml 中的 localhost 硬编码不影响实际运行
+  3. 健康检查端点路径由 compose 的 healthcheck 控制，不在 JAR 内
+  4. 若后续需修改 YAML 内容，直接 sed 修改源码目录后重新打包即可
+
+---
+
+四、行动清单
+============
+  [ ] P0：修改 docker-compose.yml，healthcheck 路径追加 /actuator/health
+  [ ] P0：重新 docker-compose down && up -d
+  [ ] P1：确认 Nacos 网络模式，决定 iot-gateway/gb28181 是否加入 easyaiot-network
+  [ ] P1：如需修复，修改 Nacos 地址为 easyaiot-nacos:8848
+  [ ] P2：观察服务日志，确认 DB/Redis/Kafka 连接无报错
+  [ ] P2：稳定后，批量 sed 替换 application-local.yaml 中的 localhost
+
+=====================================================================
+报告结束
+=====================================================================

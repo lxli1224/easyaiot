@@ -1,0 +1,39 @@
+{
+	"meta":	{
+		"firstVer":	"0",
+		"snapshotVer":	"612",
+		"commitVer":	"612",
+		"lastVer":	"612"
+	},
+	"files":	[{
+			"firstVer":	"0",
+			"lastVer":	"12",
+			"createTs":	"1780572572",
+			"closeTs":	"1780572572",
+			"fileSize":	"25398"
+		}, {
+			"firstVer":	"13",
+			"lastVer":	"212",
+			"createTs":	"1780572572",
+			"closeTs":	"1780602904",
+			"fileSize":	"174696"
+		}, {
+			"firstVer":	"213",
+			"lastVer":	"412",
+			"createTs":	"1780602904",
+			"closeTs":	"1780632957",
+			"fileSize":	"178000"
+		}, {
+			"firstVer":	"413",
+			"lastVer":	"612",
+			"createTs":	"1780632957",
+			"closeTs":	"1780663010",
+			"fileSize":	"178000"
+		}, {
+			"firstVer":	"613",
+			"lastVer":	"-1",
+			"createTs":	"1780663010",
+			"closeTs":	"-1",
+			"fileSize":	"0"
+		}]
+}

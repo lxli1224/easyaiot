@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:35:30 CST 2026
+hibernate-validator-6.2.5.Final.jar>aliyun-all=
+hibernate-validator-6.2.5.Final.jar>huaweicloud=
+hibernate-validator-6.2.5.Final.pom>aliyun-all=
+hibernate-validator-6.2.5.Final.pom>huaweicloud=

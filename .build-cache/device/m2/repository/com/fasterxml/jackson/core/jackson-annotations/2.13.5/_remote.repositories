@@ -1,0 +1,7 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:36:14 CST 2026
+jackson-annotations-2.13.5.jar>aliyun-all=
+jackson-annotations-2.13.5.jar>aliyun-plugin=
+jackson-annotations-2.13.5.jar>huaweicloud=
+jackson-annotations-2.13.5.pom>aliyun-all=
+jackson-annotations-2.13.5.pom>huaweicloud=

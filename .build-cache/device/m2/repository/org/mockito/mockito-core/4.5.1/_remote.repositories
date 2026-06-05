@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:37:03 CST 2026
+mockito-core-4.5.1.jar>aliyun-all=
+mockito-core-4.5.1.jar>huaweicloud=
+mockito-core-4.5.1.pom>aliyun-all=
+mockito-core-4.5.1.pom>huaweicloud=

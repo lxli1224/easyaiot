@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:34:31 CST 2026
+asm-7.2.jar>aliyun-all=
+asm-7.2.jar>aliyun-plugin=
+asm-7.2.pom>aliyun-all=
+asm-7.2.pom>aliyun-plugin=

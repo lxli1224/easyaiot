@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:39:03 CST 2026
+spring-jdbc-5.3.31.jar>aliyun-all=
+spring-jdbc-5.3.31.jar>huaweicloud=
+spring-jdbc-5.3.31.pom>aliyun-all=
+spring-jdbc-5.3.31.pom>huaweicloud=

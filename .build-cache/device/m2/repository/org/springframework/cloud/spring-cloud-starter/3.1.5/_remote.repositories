@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:35:30 CST 2026
+spring-cloud-starter-3.1.5.jar>aliyun-all=
+spring-cloud-starter-3.1.5.jar>huaweicloud=
+spring-cloud-starter-3.1.5.pom>aliyun-all=
+spring-cloud-starter-3.1.5.pom>huaweicloud=

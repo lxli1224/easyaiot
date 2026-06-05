@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+swagger-core-1.5.22.jar>aliyun-all=
+swagger-core-1.5.22.jar>huaweicloud=
+swagger-core-1.5.22.pom>aliyun-all=
+swagger-core-1.5.22.pom>huaweicloud=

@@ -1,0 +1,7 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:36:14 CST 2026
+listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar>aliyun-all=
+listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar>aliyun-plugin=
+listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar>huaweicloud=
+listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom>aliyun-all=
+listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom>huaweicloud=

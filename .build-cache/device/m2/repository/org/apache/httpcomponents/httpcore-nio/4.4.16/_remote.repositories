@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:36:03 CST 2026
+httpcore-nio-4.4.16.jar>aliyun-all=
+httpcore-nio-4.4.16.jar>huaweicloud=
+httpcore-nio-4.4.16.pom>aliyun-all=
+httpcore-nio-4.4.16.pom>huaweicloud=

@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+spring-security-crypto-5.7.11.jar>aliyun-all=
+spring-security-crypto-5.7.11.jar>huaweicloud=
+spring-security-crypto-5.7.11.pom>aliyun-all=
+spring-security-crypto-5.7.11.pom>huaweicloud=

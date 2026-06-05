@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+jsqlparser-4.5.jar>aliyun-all=
+jsqlparser-4.5.jar>huaweicloud=
+jsqlparser-4.5.pom>aliyun-all=
+jsqlparser-4.5.pom>huaweicloud=

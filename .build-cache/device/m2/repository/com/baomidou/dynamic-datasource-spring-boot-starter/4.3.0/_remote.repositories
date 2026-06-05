@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:39:03 CST 2026
+dynamic-datasource-spring-boot-starter-4.3.0.jar>aliyun-all=
+dynamic-datasource-spring-boot-starter-4.3.0.jar>huaweicloud=
+dynamic-datasource-spring-boot-starter-4.3.0.pom>aliyun-all=
+dynamic-datasource-spring-boot-starter-4.3.0.pom>huaweicloud=

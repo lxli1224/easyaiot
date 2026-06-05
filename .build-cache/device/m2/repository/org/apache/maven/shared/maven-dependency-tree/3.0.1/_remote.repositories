@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:36:14 CST 2026
+maven-dependency-tree-3.0.1.jar>aliyun-all=
+maven-dependency-tree-3.0.1.jar>aliyun-plugin=
+maven-dependency-tree-3.0.1.pom>aliyun-all=
+maven-dependency-tree-3.0.1.pom>aliyun-plugin=

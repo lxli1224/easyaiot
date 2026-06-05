@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+hutool-all-5.8.25.jar>aliyun-all=
+hutool-all-5.8.25.jar>huaweicloud=
+hutool-all-5.8.25.pom>aliyun-all=
+hutool-all-5.8.25.pom>huaweicloud=

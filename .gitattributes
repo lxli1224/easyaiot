@@ -1,0 +1,36 @@
+# WEB 日志目录：不参与 diff（若误加入仓库可减少噪音）
+WEB/logs/** -diff
+WEB/docker-build-logs/** -diff
+
+# auto-labeling 上传目录：不参与 diff
+AI/services/auto-labeling/uploads/** -diff
+
+# auto-labeling 标注数据目录：不参与 diff
+AI/services/auto-labeling/static/annotations/** -diff
+
+# 构建缓存（项目根 .build-cache，运行时由 install_linux*.sh 填充）
+.build-cache/** -diff
+
+# gpustack 数据目录：不参与 diff
+.scripts/docker/gpustack_data/** -diff
+
+# dify 数据目录：不参与 diff
+.scripts/docker/dify_data/** -diff
+
+# milvus 数据与配置目录：不参与 diff
+.scripts/docker/milvus_config/** -diff
+.scripts/docker/milvus_data/** -diff
+
+# ZLMediaKit 运行时配置：不参与 diff
+.scripts/zlmediakit/conf/config.ini -diff
+
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.flv binary
+*.pt binary
+*.onnx binary
+*.bin binary
+
+
+.image/ binary

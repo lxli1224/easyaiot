@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:36:14 CST 2026
+sisu-guice-2.1.7-noaop.jar>aliyun-all=
+sisu-guice-2.1.7-noaop.jar>aliyun-plugin=
+sisu-guice-2.1.7.pom>aliyun-all=
+sisu-guice-2.1.7.pom>aliyun-plugin=

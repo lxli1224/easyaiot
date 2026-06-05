@@ -1,0 +1,62 @@
+apiVersion: extensions.higress.io/v1alpha1
+kind: WasmPlugin
+metadata:
+  creationTimestamp: "2026-06-04T11:30:25Z"
+  labels:
+    gpustack.ai/managed: "true"
+  managedFields:
+  - apiVersion: extensions.higress.io/v1alpha1
+    fieldsType: FieldsV1
+    fieldsV1:
+      f:metadata:
+        f:labels:
+          .: {}
+          f:gpustack.ai/managed: {}
+      f:spec:
+        f:defaultConfig:
+          .: {}
+          f:enableOnPathSuffix: {}
+          f:modelToHeader: {}
+        f:defaultConfigDisable: {}
+        f:failStrategy: {}
+        f:phase: {}
+        f:priority: {}
+        f:url: {}
+    manager: OpenAPI-Generator
+    operation: Update
+    time: "2026-06-04T11:30:25Z"
+  name: gpustack-model-router
+  namespace: higress-system
+  resourceVersion: "4"
+spec:
+  defaultConfig:
+    enableOnPathSuffix:
+    - /v1/chat/completions
+    - /v1/completions
+    - /v1/responses
+    - /v1/embeddings
+    - /v1/audio/transcriptions
+    - /v1/audio/speech
+    - /v1/images/generations
+    - /v1/images/edits
+    - /v1-openai/chat/completions
+    - /v1-openai/completions
+    - /v1-openai/responses
+    - /v1-openai/embeddings
+    - /v1-openai/audio/transcriptions
+    - /v1-openai/audio/speech
+    - /v1-openai/images/generations
+    - /v1-openai/images/edits
+    - /v1/rerank
+    - /v2/rerank
+    - /v1/messages
+    - /v1/messages/count_tokens
+    - /v1/complete
+    - /model/proxy
+    modelToHeader: x-higress-llm-model
+  defaultConfigDisable: false
+  failStrategy: FAIL_OPEN
+  phase: AUTHN
+  priority: 900
+  url: http://127.0.0.1:30080/wasm-plugins/model-router/2.0.0/plugin.wasm
+status: {}

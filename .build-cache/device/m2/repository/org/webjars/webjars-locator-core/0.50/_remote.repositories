@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+webjars-locator-core-0.50.jar>aliyun-all=
+webjars-locator-core-0.50.jar>huaweicloud=
+webjars-locator-core-0.50.pom>aliyun-all=
+webjars-locator-core-0.50.pom>huaweicloud=

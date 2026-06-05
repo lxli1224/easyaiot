@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:35:30 CST 2026
+bcutil-jdk15on-1.69.jar>aliyun-all=
+bcutil-jdk15on-1.69.jar>huaweicloud=
+bcutil-jdk15on-1.69.pom>aliyun-all=
+bcutil-jdk15on-1.69.pom>huaweicloud=

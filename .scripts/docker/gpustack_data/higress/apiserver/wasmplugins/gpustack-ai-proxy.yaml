@@ -1,0 +1,36 @@
+apiVersion: extensions.higress.io/v1alpha1
+kind: WasmPlugin
+metadata:
+  creationTimestamp: "2026-06-04T11:30:25Z"
+  labels:
+    gpustack.ai/managed: "true"
+  managedFields:
+  - apiVersion: extensions.higress.io/v1alpha1
+    fieldsType: FieldsV1
+    fieldsV1:
+      f:metadata:
+        f:labels:
+          .: {}
+          f:gpustack.ai/managed: {}
+      f:spec:
+        f:defaultConfig:
+          .: {}
+          f:providers: {}
+        f:defaultConfigDisable: {}
+        f:failStrategy: {}
+        f:priority: {}
+        f:url: {}
+    manager: OpenAPI-Generator
+    operation: Update
+    time: "2026-06-04T11:30:27Z"
+  name: gpustack-ai-proxy
+  namespace: higress-system
+  resourceVersion: "5"
+spec:
+  defaultConfig:
+    providers: []
+  defaultConfigDisable: false
+  failStrategy: FAIL_OPEN
+  priority: 100
+  url: http://127.0.0.1:30080/wasm-plugins/ai-proxy/2.0.0/plugin.wasm
+status: {}

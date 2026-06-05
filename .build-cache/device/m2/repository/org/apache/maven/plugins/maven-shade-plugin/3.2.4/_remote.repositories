@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:36:14 CST 2026
+maven-shade-plugin-3.2.4.jar>aliyun-all=
+maven-shade-plugin-3.2.4.jar>aliyun-plugin=
+maven-shade-plugin-3.2.4.pom>aliyun-all=
+maven-shade-plugin-3.2.4.pom>aliyun-plugin=

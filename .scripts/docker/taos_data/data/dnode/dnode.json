@@ -1,0 +1,13 @@
+{
+	"dnodeId":	1,
+	"dnodeVer":	"2",
+	"engineVer":	"30000000",
+	"clusterId":	"7771993143026979355",
+	"dropped":	0,
+	"dnodes":	[{
+			"id":	1,
+			"fqdn":	"localhost",
+			"port":	6030,
+			"isMnode":	1
+		}]
+}

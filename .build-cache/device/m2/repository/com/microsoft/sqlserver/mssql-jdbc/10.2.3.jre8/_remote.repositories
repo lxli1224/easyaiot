@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:39:03 CST 2026
+mssql-jdbc-10.2.3.jre8.jar>aliyun-all=
+mssql-jdbc-10.2.3.jre8.jar>huaweicloud=
+mssql-jdbc-10.2.3.jre8.pom>aliyun-all=
+mssql-jdbc-10.2.3.jre8.pom>huaweicloud=

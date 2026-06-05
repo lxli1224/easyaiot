@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:36:03 CST 2026
+spring-context-support-5.3.31.jar>aliyun-all=
+spring-context-support-5.3.31.jar>huaweicloud=
+spring-context-support-5.3.31.pom>aliyun-all=
+spring-context-support-5.3.31.pom>huaweicloud=

@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:36:35 CST 2026
+tomcat-embed-core-9.0.83.jar>aliyun-all=
+tomcat-embed-core-9.0.83.jar>huaweicloud=
+tomcat-embed-core-9.0.83.pom>aliyun-all=
+tomcat-embed-core-9.0.83.pom>huaweicloud=

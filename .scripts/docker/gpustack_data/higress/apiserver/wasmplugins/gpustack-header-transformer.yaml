@@ -1,0 +1,64 @@
+apiVersion: extensions.higress.io/v1alpha1
+kind: WasmPlugin
+metadata:
+  creationTimestamp: "2026-06-04T11:30:25Z"
+  labels:
+    gpustack.ai/managed: "true"
+  managedFields:
+  - apiVersion: extensions.higress.io/v1alpha1
+    fieldsType: FieldsV1
+    fieldsV1:
+      f:metadata:
+        f:labels:
+          .: {}
+          f:gpustack.ai/managed: {}
+      f:spec:
+        f:defaultConfig:
+          .: {}
+          f:reqRules: {}
+        f:defaultConfigDisable: {}
+        f:failStrategy: {}
+        f:phase: {}
+        f:priority: {}
+        f:url: {}
+    manager: OpenAPI-Generator
+    operation: Update
+    time: "2026-06-04T11:30:25Z"
+  name: gpustack-header-transformer
+  namespace: higress-system
+  resourceVersion: "4"
+spec:
+  defaultConfig:
+    reqRules:
+    - headers:
+      - newKey: x-higress-llm-model
+        oldKey: x-gpustack-model
+      - newKey: :path
+        oldKey: x-gpustack-original-path
+      - newKey: cookie
+        oldKey: x-gpustack-original-cookies
+      - newKey: authorization
+        oldKey: x-gpustack-original-authorization
+      operate: rename
+    - headers:
+      - key: x-gpustack-model
+        strategy: RETAIN_FIRST
+      - key: x-higress-llm-model
+        strategy: RETAIN_FIRST
+      - key: :path
+        strategy: RETAIN_LAST
+      - key: cookie
+        strategy: RETAIN_LAST
+      - key: authorization
+        strategy: RETAIN_LAST
+      operate: dedupe
+    - headers:
+      - fromKey: :path
+        toKey: x-gpustack-original-path
+      operate: map
+  defaultConfigDisable: false
+  failStrategy: FAIL_OPEN
+  phase: AUTHN
+  priority: 810
+  url: http://127.0.0.1:30080/wasm-plugins/transformer/2.0.0/plugin.wasm
+status: {}

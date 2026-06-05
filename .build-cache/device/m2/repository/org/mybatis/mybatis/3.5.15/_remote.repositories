@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:39:03 CST 2026
+mybatis-3.5.15.jar>aliyun-all=
+mybatis-3.5.15.jar>huaweicloud=
+mybatis-3.5.15.pom>aliyun-all=
+mybatis-3.5.15.pom>huaweicloud=

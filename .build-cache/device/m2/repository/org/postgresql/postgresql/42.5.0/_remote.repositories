@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:39:03 CST 2026
+postgresql-42.5.0.jar>aliyun-all=
+postgresql-42.5.0.jar>huaweicloud=
+postgresql-42.5.0.pom>aliyun-all=
+postgresql-42.5.0.pom>huaweicloud=

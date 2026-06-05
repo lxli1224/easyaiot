@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+jakarta.activation-api-1.2.2.jar>aliyun-all=
+jakarta.activation-api-1.2.2.jar>huaweicloud=
+jakarta.activation-api-1.2.2.pom>aliyun-all=
+jakarta.activation-api-1.2.2.pom>huaweicloud=

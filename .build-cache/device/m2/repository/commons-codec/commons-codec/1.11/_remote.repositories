@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:34:31 CST 2026
+commons-codec-1.11.jar>aliyun-all=
+commons-codec-1.11.jar>aliyun-plugin=
+commons-codec-1.11.pom>aliyun-all=
+commons-codec-1.11.pom>aliyun-plugin=

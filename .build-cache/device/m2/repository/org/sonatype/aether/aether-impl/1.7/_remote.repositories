@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:36:14 CST 2026
+aether-impl-1.7.jar>aliyun-all=
+aether-impl-1.7.jar>aliyun-plugin=
+aether-impl-1.7.pom>aliyun-all=
+aether-impl-1.7.pom>aliyun-plugin=

@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+netty-all-4.1.77.Final.jar>aliyun-all=
+netty-all-4.1.77.Final.jar>huaweicloud=
+netty-all-4.1.77.Final.pom>aliyun-all=
+netty-all-4.1.77.Final.pom>huaweicloud=

@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:39:03 CST 2026
+HikariCP-4.0.3.jar>aliyun-all=
+HikariCP-4.0.3.jar>huaweicloud=
+HikariCP-4.0.3.pom>aliyun-all=
+HikariCP-4.0.3.pom>huaweicloud=

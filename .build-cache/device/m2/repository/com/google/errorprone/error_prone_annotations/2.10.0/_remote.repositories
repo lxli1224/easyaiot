@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:39:03 CST 2026
+error_prone_annotations-2.10.0.jar>aliyun-all=
+error_prone_annotations-2.10.0.jar>huaweicloud=
+error_prone_annotations-2.10.0.pom>aliyun-all=
+error_prone_annotations-2.10.0.pom>huaweicloud=

@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+springfox-spring-webflux-3.0.0.jar>aliyun-all=
+springfox-spring-webflux-3.0.0.jar>huaweicloud=
+springfox-spring-webflux-3.0.0.pom>aliyun-all=
+springfox-spring-webflux-3.0.0.pom>huaweicloud=

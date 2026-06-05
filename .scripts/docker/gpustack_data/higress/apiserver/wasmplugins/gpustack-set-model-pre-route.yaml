@@ -1,0 +1,66 @@
+apiVersion: extensions.higress.io/v1alpha1
+kind: WasmPlugin
+metadata:
+  creationTimestamp: "2026-06-04T11:30:25Z"
+  labels:
+    gpustack.ai/managed: "true"
+  managedFields:
+  - apiVersion: extensions.higress.io/v1alpha1
+    fieldsType: FieldsV1
+    fieldsV1:
+      f:metadata:
+        f:labels:
+          .: {}
+          f:gpustack.ai/managed: {}
+      f:spec:
+        f:defaultConfig:
+          .: {}
+          f:clusterNameHeader: {}
+          f:enableOnPathPrefix: {}
+          f:enableOnPathSuffix: {}
+          f:routeNameHeader: {}
+        f:defaultConfigDisable: {}
+        f:failStrategy: {}
+        f:phase: {}
+        f:priority: {}
+        f:url: {}
+    manager: OpenAPI-Generator
+    operation: Update
+    time: "2026-06-04T11:30:25Z"
+  name: gpustack-set-model-pre-route
+  namespace: higress-system
+  resourceVersion: "4"
+spec:
+  defaultConfig:
+    clusterNameHeader: X-GPUStack-Model
+    enableOnPathPrefix:
+    - /model/proxy
+    enableOnPathSuffix:
+    - /v1/chat/completions
+    - /v1/completions
+    - /v1/responses
+    - /v1/embeddings
+    - /v1/audio/transcriptions
+    - /v1/audio/speech
+    - /v1/images/generations
+    - /v1/images/edits
+    - /v1-openai/chat/completions
+    - /v1-openai/completions
+    - /v1-openai/responses
+    - /v1-openai/embeddings
+    - /v1-openai/audio/transcriptions
+    - /v1-openai/audio/speech
+    - /v1-openai/images/generations
+    - /v1-openai/images/edits
+    - /v1/rerank
+    - /v2/rerank
+    - /v1/messages
+    - /v1/messages/count_tokens
+    - /v1/complete
+    routeNameHeader: X-GPUStack-Route-Name
+  defaultConfigDisable: false
+  failStrategy: FAIL_OPEN
+  phase: AUTHN
+  priority: 90
+  url: http://127.0.0.1:30080/wasm-plugins/gpustack-set-header-pre-route/1.0.0/plugin.wasm
+status: {}

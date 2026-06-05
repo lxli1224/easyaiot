@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:38:33 CST 2026
+https\://maven.aliyun.com/nexus/content/groups/public/.error=
+https\://maven.aliyun.com/nexus/content/groups/public/.lastUpdated=1780407513369
+https\://maven.aliyun.com/repository/public/.error=
+https\://maven.aliyun.com/repository/public/.lastUpdated=1780407513221
+https\://mirrors.huaweicloud.com/repository/maven/.error=
+https\://mirrors.huaweicloud.com/repository/maven/.lastUpdated=1780407512961

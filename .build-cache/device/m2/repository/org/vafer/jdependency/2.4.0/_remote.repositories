@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:36:14 CST 2026
+jdependency-2.4.0.jar>aliyun-all=
+jdependency-2.4.0.jar>aliyun-plugin=
+jdependency-2.4.0.pom>aliyun-all=
+jdependency-2.4.0.pom>aliyun-plugin=

@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jun 02 21:33:47 CST 2026
+checker-qual-3.41.0.jar>aliyun-all=
+checker-qual-3.41.0.jar>huaweicloud=
+checker-qual-3.41.0.pom>aliyun-all=
+checker-qual-3.41.0.pom>huaweicloud=

@@ -1,0 +1,44 @@
+# Git 相关
+.git
+.gitignore
+
+# IDE 相关
+.idea
+.vscode
+*.iml
+*.ipr
+*.iws
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# 文档
+*.md
+README*
+LICENSE
+
+# 脚本文件（不需要在容器中）
+*.sh
+
+# Docker 相关
+docker-compose.yml
+Dockerfile
+Dockerfile.base
+docker-bake.hcl
+.dockerignore
+
+# 构建缓存（Maven 经 --build-context maven-repo 挂载，勿打进 COPY 上下文）
+.build-cache
+
+# 其他
+.DS_Store
+Thumbs.db
+
